@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎮 Game Hub</h1>
+    <input id="search" type="search" placeholder="Search games..." autocomplete="off">
+  </header>
+
+  <main>
+    <section id="player" class="player">
+      <div class="player-bar">
+        <strong id="player-title">Pick a game below</strong>
+        <span>
+          <button id="fullscreen" hidden>Fullscreen</button>
+          <button id="close" hidden>✕ Close</button>
+        </span>
+      </div>
+      <div id="frame-holder" class="frame-holder">
+        <p class="placeholder">Click any game to play it here 👇</p>
+      </div>
+    </section>
+
+    <h2>All games</h2>
+    <section id="grid" class="grid"></section>
+    <p id="empty" class="empty" hidden>No games found.</p>
+  </main>
+
+  <script src="games-fallback.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
